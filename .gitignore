@@ -1,0 +1,5 @@
+node_modules/
+backend/db/*.json
+.env
+*.log
+.DS_Store
